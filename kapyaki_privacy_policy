@@ -1,0 +1,74 @@
+KAPYAKI PRIVACY POLICY
+Bytemontan | Kampala, Uganda
+Last updated: June 8, 2026
+
+1. INTRODUCTION
+
+Kapyaki is a crowd-powered advertising and research platform operated by Bytemontan, Kampala, Uganda. This Privacy Policy explains what information we collect, how we use it, and your rights regarding that information.
+
+By registering or using Kapyaki you agree to this policy.
+
+2. INFORMATION WE COLLECT
+
+We collect the following information:
+
+Phone number — used as your account identifier and for OTP verification
+Name — provided during profile setup
+Mobile money details — phone number and network (MTN MoMo or Airtel Money) used for withdrawals
+Referral code — if you enter one during registration
+Device fingerprint — a one-way hash of your device identifiers used solely to enforce the one-account-per-device policy and detect fraud. The raw device ID is never stored.
+FCM token — a Firebase device token used to send you push notifications
+Interaction data — records of campaigns you have viewed, completed, or answered, used to calculate your earnings
+Transaction records — wallet credits, withdrawals, and referral earnings
+We do NOT collect passwords, location data, contacts, camera, or microphone data.
+
+3. HOW WE USE YOUR INFORMATION
+
+To create and manage your account
+To verify your identity via OTP
+To enforce the one-account-per-device policy and prevent fraud
+To calculate and credit earnings for campaign interactions and referrals
+To process withdrawal requests to your mobile money account
+To send push notifications about new campaigns, payments, and referral activity
+To comply with applicable Ugandan law and financial regulations
+4. THIRD-PARTY SERVICES
+
+We share limited data with the following third parties solely to operate the service:
+
+MTN Mobile Money Uganda / Airtel Money Uganda — receives your mobile money number to process withdrawals
+Google Firebase — receives your device FCM token to deliver push notifications
+We do not sell your personal data to advertisers or any other third parties.
+
+5. ADVERTISER DATA
+
+Advertisers see only aggregated statistics (total views, completion rates). They do not have access to your name, phone number, or any personally identifiable information.
+
+6. DATA RETENTION
+
+We retain your account data for as long as your account is active. Transaction records are retained for a minimum of five (5) years to comply with financial record-keeping obligations. If you request account deletion, personal profile data will be deleted within 30 days.
+
+7. SECURITY
+
+We use HTTPS for all data in transit and hashed device fingerprints. No method of transmission or storage is 100% secure, but we take reasonable precautions to protect your information.
+
+8. CHILDREN'S PRIVACY
+
+Kapyaki is not intended for users under the age of 18. We do not knowingly collect personal information from minors.
+
+9. YOUR RIGHTS
+
+You have the right to:
+
+Access the personal data we hold about you
+Request correction of inaccurate data
+Request deletion of your account and personal data
+Withdraw consent to push notifications at any time via your device settings
+10. CHANGES TO THIS POLICY
+
+We may update this Privacy Policy from time to time. Continued use of Kapyaki after changes constitutes acceptance of the updated policy.
+
+11. CONTACT US
+
+Bytemontan
+Kampala, Uganda
+Email: bytemontan@gmail.com
